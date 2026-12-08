@@ -27,7 +27,7 @@
   header{background:var(--navy);padding:16px 0;border-bottom:2px solid var(--gold)}
   .brand{display:flex;align-items:center;gap:12px;color:#fff}
   .navc{margin-left:auto;color:var(--gold2);font-size:13px;font-weight:500;text-decoration:none;border:1px solid rgba(201,162,39,.6);padding:6px 12px;border-radius:4px}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth}section[id],.vid[id]{scroll-margin-top:12px}
   .shield{height:44px;width:auto;flex:none}
   .flogo{display:block;width:220px;max-width:70%;margin-bottom:18px}
   .brand b{font-family:Lora,serif;letter-spacing:.12em;font-size:15px;display:block}
@@ -118,13 +118,13 @@
 <main class="wrap">
   <div class="quick"><small>Resposta rápida</small><p>A gestante <strong>pode</strong> pedir demissão. Mas, por ter estabilidade, o pedido <strong>só é válido com a assistência do sindicato</strong> (ou de autoridade competente), conforme o art. 500 da CLT e o Tema 55 do TST.</p></div>
 
-  <div class="vid">
+  <div class="vid" id="video">
     <h2>Entenda em 50 segundos</h2>
     <video controls playsinline preload="none" poster="poster.jpg"><source src="video-gestante.mp4" type="video/mp4">Seu navegador não reproduz vídeo.</video>
     <p>Vídeo informativo · Túlio Souza · Advogado OAB/PB 29.483</p>
   </div>
 
-  <section>
+  <section id="regra">
     <h2>A regra em poucas palavras</h2>
     <p>Desde a confirmação da gravidez até 5 meses após o parto, a empregada não pode ser dispensada sem justa causa. É a chamada <strong>estabilidade da gestante</strong>, prevista na Constituição.</p>
     <p>Como ela tem estabilidade, a CLT exige um cuidado a mais quando é ela quem pede para sair:</p>
@@ -140,7 +140,7 @@
     
   </section>
 
-  <section>
+  <section id="tese">
     <h2>O que o TST decidiu</h2>
     <p>O Tribunal Superior do Trabalho uniformizou o tema em julgamento de recursos repetitivos. A tese vale para todos os juízes e tribunais trabalhistas do país:</p>
     <div class="law">“A validade do pedido de demissão da empregada gestante, detentora da garantia provisória de emprego prevista no artigo 10, inciso II, alínea b, do ADCT, está condicionada à assistência do sindicato profissional ou da autoridade local competente, nos termos do artigo 500 da CLT.”
@@ -152,7 +152,7 @@
     </div>
   </section>
 
-  <section>
+  <section id="faq">
     <h2>Perguntas frequentes</h2>
     <details><summary>Estou grávida e quero pedir demissão. Posso?</summary><p>Pode. Pedir demissão é um direito da trabalhadora, inclusive durante a gravidez. Mas, como a gestante tem estabilidade, o pedido só é válido se for feito com a assistência do sindicato da categoria (ou, se não houver sindicato, perante a autoridade competente do Ministério do Trabalho ou da Justiça do Trabalho), conforme o art. 500 da CLT. Ao pedir demissão, ela abre mão da estabilidade — por isso vale entender bem o que está deixando de lado antes de decidir.</p></details>
     <details><summary>Se eu pedir demissão grávida, o que eu recebo?</summary><p>Em regra, quem pede demissão recebe saldo de salário, férias vencidas e proporcionais com 1/3 e 13.º proporcional. Não há multa de 40% do FGTS, saque do FGTS nem seguro-desemprego. Já se o pedido for considerado inválido por falta de assistência, a discussão passa a envolver os direitos do período de estabilidade. Cada caso deve ser analisado individualmente.</p></details>
@@ -163,7 +163,7 @@
     <details><summary>Quais documentos ajudam a entender o caso?</summary><p>Ajudam: a carta de pedido de demissão, o termo de rescisão (TRCT), a carteira de trabalho, os contracheques e exames que mostrem a data da gravidez (como ultrassom ou beta-HCG).</p></details>
   </section>
 
-  <section>
+  <section id="resumo">
     <h2>Resumo</h2>
     <ul class="check">
       <li>A gestante tem estabilidade desde a confirmação da gravidez até 5 meses após o parto.</li>
