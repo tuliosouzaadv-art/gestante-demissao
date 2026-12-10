@@ -77,6 +77,9 @@
   .step.last:before{background:var(--red);color:#fff}
   @media(min-width:640px){.steps{grid-template-columns:repeat(3,1fr)}.step{padding:60px 16px 16px;text-align:center}.step:before{left:50%;top:16px;transform:translateX(-50%)}}
   .card{border-top:3px solid var(--gold)}
+  .cards .card:last-child:nth-child(odd){grid-column:1/-1;background:#FFFBEE}
+  details[open] summary{color:var(--red)}
+
   main strong{background:linear-gradient(transparent 62%,rgba(201,162,39,.35) 62%);color:var(--navy)}
   .quick strong{background:none}
   .law{border-left-width:5px;background:#FFFBEF;font-size:17px}
@@ -149,12 +152,14 @@
     <div class="cards">
       <div class="card"><h3>Por que existe essa regra?</h3><p>Para proteger a gestante de pressões para “pedir para sair” e garantir que ela entenda que está abrindo mão de um direito.</p></div>
       <div class="card"><h3>Vale para quem?</h3><p>Para a empregada com carteira assinada, inclusive a doméstica, que estava grávida quando pediu demissão.</p></div>
+      <div class="card"><h3>Cada caso depende dos detalhes</h3><p>Data da saída, se havia assistência do sindicato, se a empresa sabia da gravidez e se houve pressão: tudo isso muda a análise. Existem decisões em sentidos diferentes.</p></div>
     </div>
   </section>
 
   <section id="faq">
     <h2>Perguntas frequentes</h2>
     <details><summary>Estou grávida e quero pedir demissão. Posso?</summary><p>Pode. Pedir demissão é um direito da trabalhadora, inclusive durante a gravidez. Mas, como a gestante tem estabilidade, o pedido só é válido se for feito com a assistência do sindicato da categoria (ou, se não houver sindicato, perante a autoridade competente do Ministério do Trabalho ou da Justiça do Trabalho), conforme o art. 500 da CLT. Ao pedir demissão, ela abre mão da estabilidade — por isso vale entender bem o que está deixando de lado antes de decidir.</p></details>
+    <details><summary>E a indenização?</summary><p>Quando a gestante pede demissão sem a assistência do sindicato, a Justiça do Trabalho pode considerar esse pedido inválido. Nesses casos, é possível discutir o pagamento do período da estabilidade, como salários e outros direitos. Mas nem sempre acontece: depende de coisas como a data da saída, se a empresa sabia da gravidez e se houve pressão. Por isso, cada situação precisa ser analisada individualmente.</p></details>
     <details><summary>Se eu pedir demissão grávida, o que eu recebo?</summary><p>Em regra, quem pede demissão recebe saldo de salário, férias vencidas e proporcionais com 1/3 e 13.º proporcional. Não há multa de 40% do FGTS, saque do FGTS nem seguro-desemprego. Já se o pedido for considerado inválido por falta de assistência, a discussão passa a envolver os direitos do período de estabilidade. Cada caso deve ser analisado individualmente.</p></details>
     <details><summary>Pedi demissão grávida. Perco a licença-maternidade?</summary><p>Não necessariamente. A trabalhadora que deixa o emprego pode continuar com a qualidade de segurada do INSS por um período (em regra, até 12 meses após o fim do vínculo) e, nesse caso, pode ter direito ao salário-maternidade pago pelo INSS. As regras são do INSS e vale conferir a situação no Meu INSS.</p></details>
     <details><summary>Eu pedi demissão grávida e assinei tudo. Ainda vale a regra?</summary><p>A assinatura, sozinha, não supre a exigência. O que a lei pede é a assistência do sindicato ou de autoridade competente no momento do pedido. Cada caso precisa ser analisado com os documentos.</p></details>
