@@ -97,6 +97,19 @@
   .author{display:flex;align-items:center;gap:16px}
   .author img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);flex:none}
   @media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+  .stats div{background:#fff;border-top:3px solid var(--gold);border-radius:8px;padding:12px 10px;text-align:center;box-shadow:0 1px 3px rgba(11,31,58,.08)}
+  .stats b{display:block;font-family:Lora,serif;font-size:22px;color:var(--navy)}
+  .stats span{font-size:13px;color:var(--muted)}
+  @media(min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}
+  .calc{background:var(--navy);color:#fff;border-radius:8px;padding:20px 22px;margin:0 0 18px;border-left:4px solid var(--gold)}
+  .calc small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--gold2);margin-bottom:6px}
+  .calc h2{font-size:20px;margin:0 0 8px;color:#fff}
+  .calc p{font-size:15.5px;color:#DCE3EE;margin:6px 0}
+  .calc strong{color:var(--gold2)}
+  .calc .sum{font-family:Lora,serif;font-size:20px;color:#fff}
+  .calc .sum span{font-size:14px;color:#DCE3EE;font-family:inherit}
+  .calc .note{font-size:13px;color:#B9C4D6;font-style:italic}
 </style>
 </head>
 <body>
@@ -119,6 +132,21 @@
 
 <main class="wrap">
   <div class="quick"><small>Resposta rápida</small><p>A gestante <strong>pode</strong> pedir demissão, mas o pedido <strong>só é válido com a assistência do sindicato</strong> (art. 500 da CLT e Tema 55 do TST). Sem ela, a Justiça pode anular o pedido e a <strong>indenização do período de estabilidade</strong> pode ser discutida. <em style="font-size:15px;color:var(--muted)">Cada caso depende dos detalhes.</em></p></div>
+
+  <div class="stats">
+    <div><b>5 meses</b><span>de estabilidade após o parto</span></div>
+    <div><b>Art. 500</b><span>da CLT</span></div>
+    <div><b>Tema 55</b><span>do TST</span></div>
+    <div><b>2 anos</b><span>de prazo após o fim do contrato</span></div>
+  </div>
+
+  <div class="calc">
+    <small>Exemplo ilustrativo de cálculo</small>
+    <h2>Como se calcula o período da estabilidade</h2>
+    <p>Salário de <strong>R$ 2.500</strong> · pedido de demissão no <strong>4º mês</strong> de gravidez · estabilidade vai até <strong>5 meses após o parto</strong> = cerca de <strong>10 meses</strong> de período.</p>
+    <p class="sum">10 × R$ 2.500 = <strong>R$ 25.000</strong> <span>+ reflexos (13.º, férias com 1/3 e FGTS)</span></p>
+    <p class="note">Valores de exemplo, sem correção monetária e juros. O resultado de cada caso depende dos detalhes, e não há garantia de resultado.</p>
+  </div>
 
   <div class="vid" id="video">
     <h2>Entenda em 50 segundos</h2>
